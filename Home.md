@@ -5,4 +5,4 @@ description: Description 123
 
 Welcome to the .github wiki!
 
-<https://cloudformed.cf>
+<https://raw.githubusercontent.com/wiki/cloudformed/.github/Home.md>
